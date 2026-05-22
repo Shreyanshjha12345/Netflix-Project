@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #1a1a1a;
+}
+
+header {
+    font-style: italic;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(255, 255, 255);
+    background-color: black;
+    text-shadow: -5px 5px 10px gold;
+    padding: 20px;
+    text-align: center;
+}
+
+.form-box {
+    background-image: url('/netflix-img/images/250px-Netflix_2016_N_logo.svg.png'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+    text-shadow: -5px 5px 10px black;
+    padding: 40px 20px; /* Gives some breathing room inside the gradient area */
+}
+
+footer {
+    background-color: black; /* Makes the footer solid black */
+    color: white;
+    padding: 20px;
+    text-align: left;   
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}

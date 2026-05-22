@@ -1,0 +1,494 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    color: white;
+}
+
+.header {
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(netflix-img/images/header-image.png);
+    background-size: cover;
+    background-position: center;
+    padding: 10px 8%;
+    position: relative;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+
+logo {
+    width: 150px;
+    cursor: pointer;
+}
+
+nav button {
+    border: 0;
+    outline: 0;
+    background-color: #db0001;
+    color: #fff;
+    padding: 7px 20px;
+    font-size: 12px;
+    border-radius: 4px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+.language-btn {
+    display: inline-flex;
+    align-items: center;
+    background: transparent;
+    border: 1px solid #fff;
+    padding: 7px 10px;
+}
+
+.language-btn img {
+    width: 10px;
+    margin-left: 10px;
+}
+
+.header-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    margin-top: 100px;
+}
+
+.header-content h1 {
+    font-size: 60px;
+    line-height: 70px;
+    font-weight: 600;
+    max-width: 650px;
+
+}
+
+.header-content h1 {
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.email-signup {
+    background-color: #ffffff;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    margin-top: 30px;
+    overflow: hidden;
+}
+
+.email-signup input {
+    flex: 1;
+    border: 0;
+    outline: 0;
+    margin-left: 20px;
+}
+
+.email-signup button {
+    background: #db0001;
+    border: 0;
+    outline: 0;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 15px 30px;
+}
+
+
+.faq {
+    padding: 10px 12%;
+    text-align: center;
+    font-size: 18px;
+}
+
+.faq h2 {
+    font-weight: 500;
+    font-size: 40px;
+}
+
+.accordion {
+    margin: 60px auto;
+    width: 100%;
+    max-width: 750px;
+}
+
+.accordion li {
+    list-style: none;
+    width: 100%;
+    padding: 5px;
+}
+
+.accordion li label {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    font-size: 18px;
+    font-weight: 500;
+    background: #303030;
+    margin-bottom: 2px;
+    cursor: pointer;
+    position: relative;
+}
+
+label::after {
+    content: '+';
+    font-size: 34px;
+    position: absolute;
+    right: 20px;
+    transition: transform 0.5s;
+}
+
+input[type="radio"] {
+    display: none;
+}
+
+.accordion .content {
+    background: #303030;
+    text-align: left;
+    padding: 0 20px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s, padding 0.5s;
+}
+
+.accordion input[type="radio"]:checked+label+.content {
+    max-height: 600px;
+    padding: 30px 20px;
+}
+
+
+.accordion input[type="radio"]:checked+label::after {
+    transform: rotate(135deg);
+}
+
+.contact h3 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.contact .footer-email {
+    max-width: 600px;
+
+    margin: 10px auto 0 auto;
+
+    padding: 10px 20px;
+}
+
+.footer-call {
+    font-size: 16px;
+    color: #737373;
+    margin-bottom: 30px;
+    margin-left: 50px;
+}
+
+.footer-columns {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 12px;
+    text-decoration: none;
+    margin-left: 50px;
+}
+
+.footer-col a {
+    display: block;
+    color: #737373;
+    text-decoration: none;
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+.footer-col a:hover {
+    color: #e5e5e5;
+
+}
+
+.slider-section {
+    padding: 0 5%;
+}
+
+.title {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.slider-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.card-wrapper {
+    display: flex;
+    gap: 15px;
+    overflow-x: hidden;
+    /* Hide the scrollbar */
+    scroll-behavior: smooth;
+    /* Smooth sliding effect */
+    padding: 10px 0;
+}
+
+.card {
+    position: relative;
+    min-width: 220px;
+    /* Width of each card */
+    height: 330px;
+    border-radius: 8px;
+    overflow: hidden;
+    flex-shrink: 0;
+    /* Prevent cards from squishing */
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    z-index: 10;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* Ensure image fills the card nicely */
+}
+
+/* The large numbers overlayed on cards */
+.card-number {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    font-size: 5rem;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1;
+    pointer-events: none;
+    /* Allows clicking through the number to the card */
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* Navigation Buttons */
+.nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    z-index: 100;
+    font-size: 1.5rem;
+    border-radius: 4px;
+}
+
+.nav-btn:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.prev-btn {
+    left: -50px;
+    /* Positioned outside the container */
+}
+
+.next-btn {
+    right: -50px;
+    /* Positioned outside the container */
+}
+
+/* Responsive for small screens */
+@media (max-width: 768px) {
+    .prev-btn {
+        left: 0;
+    }
+
+    .next-btn {
+        right: 0;
+    }
+
+    .card {
+        min-width: 160px;
+        height: 240px;
+    }
+
+    .card-number {
+        font-size: 3rem;
+    }
+}
+
+
+.cards-container {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background: linear-gradient(135deg, #1a1a2e, #16213e, #1a1a2e);
+    border-radius: 15px;
+    padding: 30px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 280px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card-content h3 {
+    color: #fff;
+    font-size: 22px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.card-content p {
+    color: #aaa;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.card-icon {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    margin-top: 20px;
+}
+
+/* TV Icon */
+.tv-icon {
+    position: relative;
+}
+
+.tv-screen {
+    width: 55px;
+    height: 40px;
+    background: linear-gradient(135deg, #ff00ff, #ff4444);
+    border-radius: 5px;
+    border: 3px solid #888;
+    box-shadow: 0 0 15px rgba(255, 0, 255, 0.5);
+}
+
+.tv-stand {
+    width: 3px;
+    height: 12px;
+    background: #ff4488;
+    margin: 0 auto;
+}
+
+.tv-base {
+    width: 25px;
+    height: 3px;
+    background: #ff4488;
+    margin: 0 auto;
+    border-radius: 2px;
+}
+
+/* Download Icon */
+.download-icon {
+    width: 60px;
+    height: 60px;
+    background: radial-gradient(circle, #ff6699, #cc3366, #661133);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 20px rgba(255, 50, 100, 0.4);
+}
+
+.download-arrow {
+    color: #cc0033;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* Megaphone Icon */
+.megaphone-wrapper {
+    position: relative;
+}
+
+.megaphone {
+    font-size: 45px;
+}
+
+.sparkle {
+    position: absolute;
+    color: #ff6633;
+    font-size: 12px;
+}
+
+.sparkle-1 {
+    top: -10px;
+    left: -5px;
+}
+
+.sparkle-2 {
+    top: 5px;
+    right: -5px;
+}
+
+.sparkle-3 {
+    bottom: 15px;
+    left: 10px;
+}
+
+/* Kids Icon */
+.kids-icons {
+    display: flex;
+    gap: 5px;
+    align-items: flex-end;
+}
+
+.kid-face {
+    width: 35px;
+    height: 35px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+
+.kid-face-1 {
+    background: #ffccdd;
+    color: #333;
+}
+
+.kid-face-2 {
+    background: #ff4444;
+    color: #fff;
+    width: 30px;
+    height: 30px;
+    border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+    .cards-container {
+        flex-direction: column;
+    }
+
+    body {
+        padding: 20px;
+    }
+}
+
+#ok{
+    color: #fff;
+    font-size: 28px;
+    margin-left: 90px;
+}

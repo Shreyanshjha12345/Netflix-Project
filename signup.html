@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FEEDBACK FORM</title>
+    <link rel="icon" type="image/jpg" href="/netflix-img/images/feature-1.png">
+    <link rel="stylesheet" href="form.css">
+</head>
+    
+<body>
+
+    <header>
+        <h1>THANK YOU FOR YOUR VALUABLE FEEDBACK!</h1>
+    </header>
+
+    <div class="form-box">
+        <form action="index.php" method="POST">
+            <label for="username">USERNAME:</label>
+            <input type="text" placeholder="Spongebob" id="username" minlength="6" maxlength="15" required><br>
+            <br>
+            <label for="title">Title:</label>
+            <label for="Mr.">Mr.</label>
+            <input type="radio" id="Mr." value="Mr." name="title">
+            <label for="Mrs.">Mrs.</label>
+            <input type="radio" id="Mrs." value="Mrs." name="title">
+            <label for="Neutral">Prefer not to say</label>
+            <input type="radio" id="Neutral" value="Neutral" name="title"><br><br>
+            <br>
+            <label for="password">PASSWORD:</label>
+            <input type="text" id="password"><br><br>
+            <br>
+            <label for="email">E-MAIL:</label>
+            <input type="email" id="email" placeholder="squarepants@gmail.com"><br><br><br>
+            <label for="comment">FEEDBACK:</label>
+            <textarea id="comment" rows="3" cols="25"></textarea><br><br>
+            <br><br><br>
+            <label for="subscribe">SUBSCRIBE:</label><input type="checkbox" id="subscribe"><br><br>
+            <br>
+            <label for="payment">PAYMENT OPTIONS:</label>
+            <select id="payment">
+                <option value="VISA">VISA</option>
+                <option value="Mastercard">MasterCard</option>
+                <option value="UPI">UPI</option>
+            </select><br><br>
+            <br>
+            <label id="bday">D.O.B:</label>
+            <input type="date" id="bday"><br><br>
+            <br>
+            <input type="reset"><br><br>
+            <input type="submit">
+        </form>
+    </div>
+
+    <footer>
+        <p>
+            Author: Shreyansh Jha<br>
+            &copy; 2026 copyright reserved<br>
+            shreyansh.jha35@gmail.com
+        </p>
+    </footer>
+
+</body>
+</html>
